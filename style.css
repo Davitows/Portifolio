@@ -1,0 +1,349 @@
+* {margin: 0;
+box-sizing: border-box;
+font-family: Work Sans;}
+
+header {
+height: 8vh;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: space-around;
+font-family: Josefin+Sans;
+font-weight: 600;}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+  }
+  
+
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    -webkit-transition: .4s;
+    transition: .4s;
+  }
+  
+  input:checked + .slider {
+    background-color: #2196F3;
+  }
+  
+  input:focus + .slider {
+    box-shadow: 0 0 1px #2196F3;
+  }
+  
+  input:checked + .slider:before {
+    -webkit-transform: translateX(26px);
+    -ms-transform: translateX(26px);
+    transform: translateX(26px);
+  }
+  
+
+  .slider.round {
+    border-radius: 34px;
+  }
+  
+  .slider.round:before {
+    border-radius: 50%;
+  }
+
+  body {
+      background-image: url(Imagens/BANNER.png);
+      background-size: 100%;
+      background-repeat: no-repeat;
+      overflow-x: hidden;}
+
+.language {display: block;
+border-radius: 25px;
+background-color: rgb(255, 255, 255);
+height: 60px;
+width: 120px;
+border-color: black;
+border-style: solid;
+display: flex;
+align-items: center;
+justify-content: space-around;}
+.language>p {font-size: 20px;}
+
+.laranja {color: #FF5900;
+font-weight: 600;}
+
+
+a {text-decoration: none;
+color: white;
+font-size: 24px;}
+
+.nomezao1 {font-size: 128px;
+font-weight: 600;
+color: white;
+position: relative;
+left: 11.56%;}
+
+.nomezao2 {font-size: 128px;
+font-weight: 600;
+color: white;
+position: relative;
+left: 11.56%;}
+
+.f1 {font-size: 32px;
+font-weight: 300;
+color: white;
+position: relative;
+left: 12%;
+padding-top: 6%;}
+
+.f2 {font-size: 32px;
+font-weight: 300;
+color: white;
+position: relative;
+left: 12%;
+padding-bottom: 11.65%;}
+
+section>div:first-of-type {background-color: #010101;
+width: 80%;
+margin: auto;
+margin-top: 6%;
+height: 165vh;
+color: white;
+border-radius: 90px;}
+
+.eu {color: #FF5900;
+font-weight: 600;}
+
+.fotominha {height: 600px}
+
+.sobremim {color: #FF5900;
+font-weight: 600;
+font-size: 96px;}
+.tgrade {display: flex;
+padding-top: 3%;
+align-items: center;
+justify-content: space-around;
+font-size: 24px;}
+
+.tt {color: #FF5900;
+font-weight: 600;
+font-size: 96px;
+padding-left: 5%;
+margin-top: 2%;}
+
+.tgrade2 {padding: 3%;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+align-items: center;}
+
+#skill {display: block;
+border-radius: 20px;
+background-color: rgb(255, 255, 255);
+height: 90px;
+font-size: 24px;
+font-weight: 600;
+width: 300px;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+margin-left: 2%;
+margin-bottom: 2%;
+color: #FF5900;
+}
+
+.resto {font-size: 32px;
+padding: 2%;
+padding-left: 9%;
+font-weight: 600;}
+
+.hal>li {font-size: 25px;
+font-weight: 300;
+padding-top: 3%;
+color: white;}
+
+.r0 {color: #FF5900;
+font-size: 96px;
+font-weight: 600;
+padding-top: 5%;
+padding-left: 15%;}
+
+#contato {  display: grid;
+grid-template-columns: 1fr;
+grid-template-rows: auto 155px; 
+gap: 10px;}
+
+.r1{font-size: 96px;
+font-weight: 600;
+padding-top: 2%;
+margin-right: 6%;
+padding-left: 15%;
+display: grid;
+grid-template-columns: 1fr 1fr;}
+
+.u0 {color: #FF5900;
+    font-size: 40px;
+    font-weight: 600;
+    padding-top: 5%;
+    padding-left: 15%;}
+
+.negocio {display: flex;
+margin-left: 15%;
+padding-top: 2%;}
+
+.redesS {width: 200px;
+height: 250px;
+background-color: #ffffff;
+border-radius: 20px;
+display: grid;
+justify-content: center;
+text-align: center;
+align-items: center;
+}
+
+.redesS>img {width: 60px;
+padding-left: 1%;
+margin: auto;}
+
+main>div:first-of-type {background-color: #010101;
+  width: 80%;
+  margin: auto;
+  margin-top: 1%;
+  height: 55vh;
+  color: white;
+  border-radius: 90px;}
+
+main>div>h1 {color: #FF5900;
+margin-left: 7%;
+font-size: 96px;}
+
+.projetos {display: flex;
+flex-wrap: wrap;
+justify-content: space-around;
+margin-top: 1%;}
+
+.mercury {display: block;
+background-color: #2196F3;
+width: 350px;
+height: 350px;
+border-radius: 50px;
+background-image: url(Imagens/Rectangle\ 9.png) ;
+display: grid;
+;}
+
+.mercury>h2 {padding-top: 40%;
+padding-left: 35%;}
+.mercury>p {padding-bottom: 40%;
+padding-left: 25%;}
+
+.plane {display: block;
+background-color: #2196F3;
+width: 350px;
+height: 350px;
+border-radius: 50px;
+background-image: url(Imagens/Rectangle\ 10.png) ;
+display: grid;
+grid-template-columns: 1fr;
+grid-template-rows: 1fr;}
+
+.plane>h2 {padding-top: 40%;
+padding-left: 42%;}
+.plane>p {padding-bottom: 40%;
+padding-left: 30%;}
+
+.music {display: block;
+background-color: #2196F3;
+width: 350px;
+height: 350px;
+border-radius: 50px;
+background-image: url(Imagens/Rectangle\ 11.png) ;
+display: grid;
+grid-template-columns: 1fr;
+grid-template-rows: 1fr;}
+
+.music>h2 {padding-top: 40%;
+padding-left: 42%;}
+.music>p {padding-bottom: 40%;
+padding-left: 30%;}
+
+#contato>p {color: #FF5900;
+font-size: 96px;
+font-weight: 600;
+padding-left: 15%;
+margin-top: 3%;}
+
+#formulario {display: grid;
+grid-template-columns: 1fr;
+padding-left: 14.5%;}
+
+#formulario>div {display: flex;}
+
+#Nome {display: block;
+width: 40%;
+height: 7vh;
+border: solid 2px #c2c2c2;
+border-radius: 25px;}
+#email {display: block;
+width: 40%;
+height: 7vh;
+border: solid 2px #c2c2c2;
+border-radius: 25px;}
+#assunto {display: block;
+width: 80%;
+height: 20vh;
+border: solid 2px #c2c2c2;
+border-radius: 25px;
+margin-top: 1%;}
+#botaozao {width: 80%;
+height: 3.5vh ;
+border-radius: 10px;
+margin-top: 1%;
+background-color: #FF5900;
+border: solid 2px #c54703;
+color: white;
+font-weight: 500;}
+#formulario>#telefone{display: grid;
+grid-template-columns: 1fr;
+height: 14vh;
+width: 100%;
+margin-top: 2%;}
+#telefone>p {font-size: 36px;
+font-weight: 600;
+padding-left: 38.5%;}
+#telefone>span {font-size: 36px;
+font-weight: 300;
+padding-left: 31%;}
+
+#formulario>#foot {color: #FF5900;
+font-size: 48px;
+margin-left: 15%;
+font-weight: 00;}
+
+
+
+
+
+
+    
